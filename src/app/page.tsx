@@ -45,7 +45,7 @@ export default function LandingPage() {
         {
           name: "Contact",          id: "contact"},
       ]}
-      brandName="TNT Landscaping"
+      brandName="Abdullah Brothers Lawn & Landscaping Services"
     />
   </div>
 
@@ -54,7 +54,7 @@ export default function LandingPage() {
       background={{
         variant: "gradient-bars"}}
       title="Transforming Outdoor Spaces"
-      description="TNT Landscaping LLC provides elite lawn care, hardscaping, and garden design services tailored to your property's unique beauty."
+      description="Abdullah Brothers Lawn & Landscaping Services provides elite lawn care, hardscaping, and garden design services tailored to your property's unique beauty."
       tag="Expert Landscaping Services"
       mediaItems={[
         {
@@ -76,7 +76,7 @@ export default function LandingPage() {
   <div id="about" data-section="about">
       <AboutMetric
       useInvertedBackground={false}
-      title="Why Choose TNT Landscaping?"
+      title="Why Choose Abdullah Brothers?"
       metrics={[
         {
           icon: CheckCircle,
@@ -194,7 +194,7 @@ export default function LandingPage() {
           imageSrc: "http://img.b2bpic.net/free-photo/man-enjoying-his-free-time-park_23-2148297541.jpg"},
       ]}
       title="Client Reviews"
-      description="See why our customers love TNT Landscaping."
+      description="See why our customers love Abdullah Brothers."
     />
   </div>
 
@@ -206,7 +206,7 @@ export default function LandingPage() {
         {
           id: "q1",          title: "Do you offer free estimates?",          content: "Yes, we provide free, no-obligation quotes for all our services."},
         {
-          id: "q2",          title: "Are you fully insured?",          content: "Yes, TNT Landscaping LLC is fully licensed and insured for your peace of mind."},
+          id: "q2",          title: "Are you fully insured?",          content: "Yes, Abdullah Brothers Lawn & Landscaping Services is fully licensed and insured for your peace of mind."},
         {
           id: "q3",          title: "What areas do you serve?",          content: "We serve the entire surrounding metro area. Contact us to check your specific address."},
       ]}
@@ -233,7 +233,7 @@ export default function LandingPage() {
 
   <div id="footer" data-section="footer">
       <FooterBaseReveal
-      logoText="TNT Landscaping LLC"
+      logoText="Abdullah Brothers Lawn & Landscaping Services"
       columns={[
         {
           title: "Services",          items: [
@@ -252,7 +252,7 @@ export default function LandingPage() {
           ],
         },
       ]}
-      copyrightText="© 2024 TNT Landscaping LLC"
+      copyrightText="© 2024 Abdullah Brothers Lawn & Landscaping Services"
     />
   </div>
       </ReactLenis>
